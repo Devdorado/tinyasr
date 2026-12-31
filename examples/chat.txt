@@ -1,0 +1,8 @@
+[17.05.27, 08:10:00] Lina: Der Termin für unser Teamtreffen ist bestätigt. Wir treffen uns am 19.05.2027 um 10:30 Uhr.
+[17.05.27, 08:11:00] Joris: Der Treffpunkt ist der Seminarraum am Wolkenkieselweg 17, 00000 Musterhafen.
+[17.05.27, 08:12:00] Lina: Bitte reserviere zwei Plätze für die Fahrt nach Berlin bis zum 18.05.2027 um 16:00 Uhr.
+[17.05.27, 08:13:00] Joris: Ich übernehme die Buchung. Schick mir bitte die Teilnehmerliste an teamreise@example.org.
+[17.05.27, 08:14:00] Lina: <Anhang: Sprachnachricht-Berlin.ogg>
+[17.05.27, 08:15:00] Joris: Hier ist die Hörprobe mit zwei Stimmen für den Test im Team.
+[17.05.27, 08:16:00] Joris: <Anhang: Sprecherwechsel-Berlin-Muenchen-Berlin.wav>
+[17.05.27, 08:17:00] Lina: Wir haben vereinbart, den Projektnamen Komet42 vor der Weitergabe aus dem Protokoll zu entfernen.

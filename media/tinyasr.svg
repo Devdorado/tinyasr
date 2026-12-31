@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="296" viewBox="0 0 1180 296" role="img" aria-labelledby="heading description">
+  <title id="heading">TinyASR Offline · DEVDORADO.IO</title>
+  <desc id="description">iPhone · DE, EN, ES, FR</desc>
+  <rect width="1180" height="296" rx="24" fill="#0A0A0F"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" fill="#ECECF4">
+    <text x="54" y="67" font-size="26" font-weight="700" letter-spacing="1"><tspan fill="#00FF88">DEV</tspan>DORADO<tspan fill="#adadc2">.IO</tspan></text>
+    <text x="50" y="175" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">TinyASR Offline</text>
+    <text x="55" y="239" font-size="23" letter-spacing="1" fill="#c1c1d5">iPhone   ·   DE   EN   ES   FR</text>
+  </g>
+  <g stroke="#00FF88" stroke-linecap="round" stroke-width="7">
+    <path d="M645 138v20" opacity="0.42"/>
+    <path d="M658 135v26" opacity="0.45"/>
+    <path d="M671 122v52" opacity="0.58"/>
+    <path d="M684 110v76" opacity="0.70"/>
+    <path d="M697 123v50" opacity="0.57"/>
+    <path d="M710 137v22" opacity="0.43"/>
+    <path d="M723 140v16" opacity="0.40"/>
+    <path d="M736 133v30" opacity="0.47"/>
+    <path d="M749 116v64" opacity="0.64"/>
+    <path d="M762 93v110" opacity="0.87"/>
+    <path d="M775 68v160" opacity="1.00"/>
+    <path d="M788 80v136" opacity="1.00"/>
+    <path d="M801 114v68" opacity="0.66"/>
+    <path d="M814 129v38" opacity="0.51"/>
+    <path d="M827 138v20" opacity="0.42"/>
+    <path d="M840 128v40" opacity="0.52"/>
+    <path d="M853 112v72" opacity="0.68"/>
+    <path d="M866 84v128" opacity="0.96"/>
+    <path d="M879 48v200" opacity="1.00"/>
+    <path d="M892 24v248" opacity="1.00"/>
+    <path d="M905 57v182" opacity="1.00"/>
+    <path d="M918 88v120" opacity="0.92"/>
+    <path d="M931 70v156" opacity="1.00"/>
+    <path d="M944 108v80" opacity="0.72"/>
+    <path d="M957 120v56" opacity="0.60"/>
+    <path d="M970 127v42" opacity="0.53"/>
+    <path d="M983 122v52" opacity="0.58"/>
+    <path d="M996 86v124" opacity="0.94"/>
+    <path d="M1009 63v170" opacity="1.00"/>
+    <path d="M1022 83v130" opacity="0.97"/>
+    <path d="M1035 107v82" opacity="0.73"/>
+    <path d="M1048 128v40" opacity="0.52"/>
+    <path d="M1061 138v20" opacity="0.42"/>
+    <path d="M1074 133v30" opacity="0.47"/>
+    <path d="M1087 125v46" opacity="0.55"/>
+    <path d="M1100 137v22" opacity="0.43"/>
+    <path d="M1113 141v14" opacity="0.39"/>
+  </g>
+</svg>
