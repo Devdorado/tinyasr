@@ -4,7 +4,7 @@
 
 [English overview](README.md) · [Beispielchat mit Audio herunterladen](https://raw.githubusercontent.com/Devdorado/tinyasr/main/examples/WhatsApp-Team.zip)
 
-TinyASR verwandelt Sprachnachrichten, Diktate und gescannte Dokumente in durchsuchbare Texte. Die App ist in der internen TestFlight-Phase. Sie benötigt iOS 17 oder neuer. Die Bedienoberfläche ist deutsch. Deutsch, Französisch, Englisch und Spanisch sind als Sprachen für die Transkription eingebaut.
+TinyASR verwandelt Sprachnachrichten, Diktate und gescannte Dokumente in durchsuchbare Texte. Die App ist in der internen TestFlight-Phase. Sie benötigt iOS 17 oder neuer. Ab Version 1.4 stehen Oberfläche und Transkription auf Deutsch, Englisch, Spanisch und Französisch zur Verfügung. Die App folgt den Spracheinstellungen des iPhones. Über **Info → Sprache in iOS ändern** gelangst du zu den Einstellungen. Falls die Sprachauswahl fehlt, füge unter **Allgemein → Sprache & Region** eine zweite bevorzugte Sprache hinzu. Die Sprache der Aufnahme wählst du unabhängig davon.
 
 ## Sprachnachrichten ohne Zwischenspeichern übernehmen
 
@@ -34,12 +34,28 @@ Der Chat und die Stimmen sind erfunden. Es werden weder ein Messenger-Konto noch
 
 ## Aufnehmen, scannen und wiederfinden
 
+<p align="center">
+  <img src="media/dictation.png" width="32%" alt="Diktat auf Deutsch mit Aufnahmetaste und Dateiimport">
+</p>
+
 | Aufgabe | Bedienung |
 | --- | --- |
-| Diktat mit Ton aufbewahren | Nach der Aufnahme **In Projekt sichern** und **Audio und Zeitmarken mitsichern** aktivieren. Standardmässig wird nur der Text gespeichert. Die Grenze liegt bei zehn Minuten pro Transkription. |
+| Diktat mit Ton aufbewahren | Nach der Aufnahme **In Projekt sichern** und **Audio und Zeitmarken mitsichern** aktivieren. Standardmässig wird nur der Text gespeichert. Diktat ist auf zehn Minuten begrenzt. |
 | Durchsuchbares PDF | **Scanner → Kamera öffnen** oder **Fotos auswählen**. Seitenreihenfolge und Ausrichtung kontrollieren. **Scan als PDF sichern** enthält die fotografierten Seiten. Für einen korrigierten Text das Text-PDF wählen. |
 | Weitere Chats | WhatsApp mit Medien exportieren. Bei Telegram den gesamten Desktop-Export einschliesslich JSON und Medienordner importieren. Aus Signal lassen sich einzelne Dateien und lesbare Textauszüge verwenden. Verschlüsselte Backups werden nicht geöffnet. |
 | Dateien ordnen | Im Projekt Ordner und Threads anlegen. Nach Absender, Datum, Grösse und Dauer filtern. Vor dem Löschen von Dubletten prüfen, zu welchen Nachrichten sie gehören. |
+
+## Mit einem Projekt weiterarbeiten
+
+**Längere Aufnahmen.** Unter **Projekte → Öffnen** eine Audiodatei oder ein Video mit Ton importieren. Möglich sind bis zu zwei Stunden je Aufnahme und insgesamt 512 MiB entpackte Dateien pro Import. Lass TinyASR für die Verarbeitung im Vordergrund. Nach einer Unterbrechung im Eintrag **Transkription fortsetzen** wählen. Vollständige Abschnitte und die Sprachwahl bleiben lokal erhalten. Für eine andere Sprache zuerst den Zwischenstand verwerfen.
+
+**Sprache wechseln.** Im Eintrag die tatsächlich gesprochene Sprache wählen und **Neue Fassung erstellen** antippen. Unter **Neue Fassung vergleichen** siehst du beide Texte. Erst **Übernehmen** ändert das aktive Transkript. Die bisherige Fassung findest du unter **Frühere Fassungen**. Eine Übersetzung findet dabei nicht statt.
+
+**Eine Stelle merken.** Während der Wiedergabe **Zeitnotiz** antippen, eine Notiz eingeben oder das Feld für eine reine Markierung leer lassen. Antippen der Zeit spielt die Stelle erneut ab. In der Suche findest du auch Notizen. Protokolle enthalten nur die aktive Fassung und lassen die Notizen weg. Über **Nur Zeitnotizen teilen** kannst du sie separat weitergeben.
+
+**Einen Chat ergänzen.** Den bestehenden Thread öffnen und unter **Chat ergänzen** einen einzelnen neuen Export mit Medien wählen. Die Vorschau zählt Einträge. Links und Anhänge können eigene Einträge sein. Für unklare Fälle bestimmst du, was zusätzlich gespeichert wird. Korrekturen und Transkripte bleiben erhalten. Mit dem Beispielchat kannst du denselben Export zweimal wählen und prüfen, ob beim zweiten Mal alle Einträge als bekannt erscheinen.
+
+**Viele Treffer.** Die Liste zeigt jeweils 100 weitere Einträge an. Ohne eigene Auswahl betreffen Protokoll und Stapelverarbeitung alle passenden Treffer. Umfang vor dem Export prüfen.
 
 ## Was auf dem Gerät bleibt
 
@@ -47,6 +63,8 @@ Die Spracherkennung und die Bildauswertung laufen lokal. Installationen, Updates
 
 **Info → App sperren** schützt die App mit Face ID, Touch ID oder Gerätecode. Die Projektablage und der Eingang sind vom Gerätebackup ausgenommen. Sichere wichtige Projekte vor dem Löschen der App.
 
-Im Projekt über das Archivsymbol **Als Archiv sichern** wählen. Über **Projekte → Archiv wiederherstellen** wird eine unabhängige Kopie erstellt. **Projektarchive sind unverschlüsselt** und enthalten die Originaldateien, auch wenn vorher ein bereinigtes Protokoll erstellt wurde. Eine normale Zusammenfassung kann ebenfalls Namen enthalten.
+Im Projekt über das Archivsymbol **Als Archiv sichern** wählen. Ab Version 1.4 ist der Passwortschutz für die Sicherung (`.aea`) voreingestellt. Wähle ein langes, eigenes Passwort mit mindestens zwölf Zeichen und bewahre es getrennt auf. **Ein verlorenes Passwort kann TinyASR nicht wiederherstellen.** Über **Projekte → Archiv wiederherstellen** entsteht eine unabhängige Kopie.
+
+Alte ZIP-Sicherungen lassen sich weiter öffnen. Sie sind ebenso wie ein ausdrücklich gewählter ZIP-Export unverschlüsselt. Jede Projektsicherung enthält auch die Originaldateien, Zeitnotizen und gespeicherten Fassungen. Wer nur das bereinigte Protokoll erhalten soll, braucht kein Projektarchiv. Eine normale Zusammenfassung kann ebenfalls Namen enthalten.
 
 Entwicklung durch [Devdorado.io](https://devdorado.io/) · iOS-Anbieter **Workandsun Canarias** (WORKANDSUN CANARIAS, SOCIEDAD LIMITADA). Bei [Rückfragen](https://devdorado.io/#contact) genügen die App-Version und die Schritte zum Nachstellen. Bitte keine privaten Chats, Aufnahmen oder Zugangsdaten senden.
